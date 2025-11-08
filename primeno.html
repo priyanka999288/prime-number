@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>pallindrom
+	</title>
+	    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+	</head>
+	<body>
+	</body>
+	<script>
+	
+		let temp = parseInt( prompt("Enter pallindrom number"));
+		let palli=temp
+		let palin = 0
+		
+		while(temp >0)
+		{
+		let k = temp%10;
+		palin = palin*10+k;
+		temp = parseInt(temp/10);
+		}
+		if(palli==palin)
+		{
+		document.write("It is pallindrom number");
+		}
+		else{
+		document.write("It is not pallindrom number");
+		}
+		
+		
+	</script>
+
+
+
+</html>
